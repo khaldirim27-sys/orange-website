@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - ORANGE</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #FFE5B4, #FFD8A8);
+    color: #4B3F2F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-box {
+    width: 350px;
+    background-color: #FFF3E0;
+    border-radius: 20px;
+    border: 2px solid #D98C4F;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+input {
+    width: 80%;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #D98C4F;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover { background-color: #C27C3B; }
+#message {
+    color: red;
+    margin-top: 10px;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<div class="login-box">
+    <img src="orange-logo.png" alt="Orange Logo" style="width:80px; margin-bottom:15px;">
+    <h2>Enter Access Code</h2>
+    <input type="password" id="codeInput" placeholder="Enter Code">
+    <br>
+    <button onclick="checkCode()">Submit</button>
+    <div id="message"></div>
+</div>
+
+<script>
+let attempts = 5;
+let lock = false;
+
+function checkCode() {
+    if(lock) return;
+    const input = document.getElementById('codeInput').value;
+    const message = document.getElementById('message');
+    
+    if(input === "RIMORANGE") {
+        window.location.href = "index.html";
+    } else {
+        attempts--;
+        if(attempts > 0) {
+            message.textContent = `Incorrect password! You have ${attempts} more attempts.`;
+        } else {
+            message.textContent = "Too many wrong attempts! Wait 2 minutes before trying again.";
+            lock = true;
+            setTimeout(() => {
+                attempts = 5;
+                lock = false;
+                message.textContent = "";
+            }, 2 * 60 * 1000); // 2 minutes
+        }
+    }
+}
+</script>
+
+</body>
+</html>
+

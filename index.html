@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Day in ORANGE</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #FFE5B4, #FFD8A8);
+    color: #4B3F2F;
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar {
+    width: 220px;
+    background-color: #D98C4F;
+    padding: 1rem;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 5;
+}
+.logo-frame {
+    background-color: #FFFFFF;
+    width: 90%;
+    padding: 0.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+.logo-img {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+.sidebar a {
+    text-decoration: none;
+    color: #FFF8E7;
+    font-weight: bold;
+    margin: 0.8rem 0;
+    width: 100%;
+    text-align: center;
+    transition: color 0.3s, transform 0.2s;
+}
+.sidebar a:hover { color: #A7CFA3; transform: scale(1.05); }
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 240px;
+    right: 20px;
+    height: 60px;
+    background-color: #D98C4F;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    padding: 0 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 2;
+    border-radius: 0 0 15px 0;
+}
+.navbar a {
+    text-decoration: none;
+    color: #FFF8E7;
+    background-color: #C27C3B;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+.navbar a:hover {
+    background-color: #A7CFA3;
+    color: #4B3F2F;
+    transform: scale(1.05);
+}
+.main-content {
+    margin-left: 220px;
+    margin-top: 180px;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-bottom: 4rem;
+}
+.container {
+    max-width: 850px;
+    width: 90%;
+    padding: 3rem;
+    background-color: #FFF3E0;
+    border-radius: 20px;
+    border: 2px solid #D98C4F;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+h1 { font-family: 'Georgia', serif; color: #D97B36; font-size: 2.2rem; margin-bottom: 1.5rem; text-shadow: 1px 1px 2px rgba(0,0,0,0.2); }
+h2 { color: #D97B36; margin-bottom: 2rem; border-bottom: 2px solid #D98C4F; padding-bottom: 0.5rem; display: inline-block; }
+.info { list-style: none; padding: 0; font-size: 1.2rem; }
+.info li { margin: 1rem 0; }
+.label { font-weight: bold; color: #A7CFA3; }
+.footer {
+    margin-left: 220px;
+    background-color: #D98C4F;
+    color: #FFF8E7;
+    text-align: center;
+    padding: 1rem 0;
+    position: fixed;
+    bottom: 0;
+    left: 220px;
+    right: 0;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+    font-weight: bold;
+    border-radius: 15px 0 0 0;
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+    <div class="logo-frame">
+        <img src="orange-logo.png" alt="Orange Logo" class="logo-img">
+    </div>
+
+    <a href="research.html">Research</a>
+    <a href="students.html">Students</a>
+    <a href="niveau-scolaire.html">Niveau Scolaire</a>
+    <a href="projects.html">Projects</a>
+    <a href="stage-notes.html">Stage Notes</a>
+</div>
+
+<div class="navbar">
+    <a href="research.html">Research</a>
+    <a href="students.html">Students</a>
+    <a href="niveau-scolaire.html">Niveau Scolaire</a>
+    <a href="projects.html">Projects</a>
+    <a href="stage-notes.html">Stage Notes</a>
+</div>
+
+<div class="main-content">
+    <div class="container">
+        <h1>First Day in ORANGE</h1>
+        <h2>Stage Observation</h2>
+        <ul class="info">
+            <li><span class="label">Nom:</span> Rim Khaldi</li>
+            <li><span class="label">Fonction:</span> Stagiaire</li>
+            <li><span class="label">Place:</span> Orange Tunisie</li>
+            <li><span class="label">Duration:</span> 1 month</li>
+        </ul>
+    </div>
+</div>
+
+<footer class="footer">
+    &copy; 2025 Rim Khaldi. All rights reserved.
+</footer>
+
+</body>
+</html>
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research - ORANGE</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background-color: #FFF8F0;
+        color: #333;
+    }
+    header {
+        background-color: #F4A261;
+        padding: 15px;
+        text-align: center;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+    header img { height: 40px; }
+    .container {
+        max-width: 700px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #FFF3E0;
+        border-radius: 15px;
+        border: 2px solid #D98C4F;
+        text-align: center;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    input[type="search"] {
+        padding: 10px;
+        width: 70%;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 1em;
+    }
+    button {
+        padding: 10px 15px;
+        border-radius: 8px;
+        border: none;
+        background-color: #81B29A;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        margin-left: 10px;
+    }
+    button:hover { background-color: #6b9983; }
+    a.back {
+        display: inline-block;
+        margin-top: 20px;
+        color: #F4A261;
+        text-decoration: none;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <img src="orange-logo.png" alt="Orange Logo">
+    Research
+</header>
+
+<div class="container">
+    <h2>Search</h2>
+    <form action="https://www.google.com/search" method="get">
+        <input type="search" name="q" placeholder="Type your search..." required>
+        <button type="submit">Search</button>
+    </form>
+    <a class="back" href="index.html">← Back to Home</a>
+</div>
+
+</body>
+</html>
+
